@@ -1,0 +1,5 @@
+streamlit>=1.50
+pandas>=2.2
+openpyxl>=3.1
+# Optional: only used by the LLM extractor toggle when ANTHROPIC_API_KEY is set
+anthropic>=0.40
